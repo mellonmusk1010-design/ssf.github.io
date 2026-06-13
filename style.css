@@ -165,11 +165,6 @@ button {
     border: 1px solid rgba(191, 215, 234, 0.75);
 }
 
-.message-box.hidden,
-.hidden {
-    display: none;
-}
-
 .screen {
     position: fixed;
     inset: 0;
@@ -216,4 +211,9 @@ button {
     background:
         linear-gradient(rgba(5, 8, 11, 0.66), rgba(5, 8, 11, 0.74)),
         url("엔딩.webp") center / cover no-repeat;
+}
+
+.message-box.hidden,
+.hidden {
+    display: none !important;
 }
